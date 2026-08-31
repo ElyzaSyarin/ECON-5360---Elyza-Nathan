@@ -1,0 +1,36 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+
+    "configurations":[{
+        "name":"Estimate model",
+        "type":"debugpy",
+        "request":"launch",
+        "program":"src/estimate.py",
+        "args":["--spec","fe","--boot","500"],
+        "console":"integratedTerminal"
+    }],
+
+    // interpreter & terminal
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+
+    // formatting
+    "[python]": {
+    "editor.defaultFormatter":"charliermarsh.ruff",
+    "editor.formatOnSave":true,
+    "editor.codeActionsOnSave": {
+        "source.organizzeImports":"explicit" }
+    },
+
+    // legibility
+    "editor.rulers": [100],
+    "editor.renderWhitespace": "trailing",
+    "editor.stickyScroll.enabled": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+
+    // notebooks
+    "notebook.output.textLineLimit": 60,
+    "jupyter.askForKernelRestart": false
+}
